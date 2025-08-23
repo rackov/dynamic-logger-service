@@ -1,0 +1,26 @@
+{"level":"info","msg":"Запуск сервиса с динамическим логированием на Gin...","time":"2025-08-23 11:11:38.287"}
+{"level":"info","msg":"Сервер слушает на порту :8080","time":"2025-08-23 11:11:38.288"}
+{"handler":"testLogHandler","level":"info","msg":"Это INFO сообщение с кастомными полями ","request_id":"","service":"dynamic-logger-service","time":"2025-08-23 11:11:44.444","version":"1.2.3"}
+{"level":"info","msg":"Это INFO сообщение.","time":"2025-08-23 11:11:44.445"}
+{"level":"warning","msg":"Это WARNING сообщение.","time":"2025-08-23 11:11:44.445"}
+{"level":"error","msg":"Это ERROR сообщение.","time":"2025-08-23 11:11:44.445"}
+{"handler":"testLogHandler","level":"info","msg":"Это INFO сообщение с кастомными полями ","request_id":"","service":"dynamic-logger-service","time":"2025-08-23 11:12:29.095","version":"1.2.3"}
+{"level":"info","msg":"Это INFO сообщение.","time":"2025-08-23 11:12:29.096"}
+{"level":"warning","msg":"Это WARNING сообщение.","time":"2025-08-23 11:12:29.096"}
+{"level":"error","msg":"Это ERROR сообщение.","time":"2025-08-23 11:12:29.096"}
+{"handler":"testLogHandler","level":"info","msg":"Это INFO сообщение с кастомными полями ","request_id":"","service":"dynamic-logger-service","time":"2025-08-23 11:14:24.850","version":"1.2.3"}
+{"level":"info","msg":"Это INFO сообщение.","time":"2025-08-23 11:14:24.850"}
+{"level":"warning","msg":"Это WARNING сообщение.","time":"2025-08-23 11:14:24.850"}
+{"level":"error","msg":"Это ERROR сообщение.","time":"2025-08-23 11:14:24.850"}
+{"handler":"testLogHandler","level":"info","msg":"Это INFO сообщение с кастомными полями ","request_id":"","service":"dynamic-logger-service","time":"2025-08-23 11:14:40.462","version":"1.2.3"}
+{"level":"info","msg":"Это INFO сообщение.","time":"2025-08-23 11:14:40.462"}
+{"level":"warning","msg":"Это WARNING сообщение.","time":"2025-08-23 11:14:40.462"}
+{"level":"error","msg":"Это ERROR сообщение.","time":"2025-08-23 11:14:40.462"}
+{"handler":"testLogHandler","level":"info","msg":"Это INFO сообщение с кастомными полями ","request_id":"","service":"dynamic-logger-service","time":"2025-08-23 11:23:08.229","version":"1.2.3"}
+{"level":"info","msg":"Это INFO сообщение.","time":"2025-08-23 11:23:08.229"}
+{"level":"warning","msg":"Это WARNING сообщение.","time":"2025-08-23 11:23:08.229"}
+{"level":"error","msg":"Это ERROR сообщение.","time":"2025-08-23 11:23:08.230"}
+{"handler":"testLogHandler","level":"info","msg":"Это INFO сообщение с кастомными полями ","request_id":"","service":"dynamic-logger-service","time":"2025-08-23 11:23:26.538","version":"1.2.3"}
+{"level":"info","msg":"Это INFO сообщение.","time":"2025-08-23 11:23:26.538"}
+{"level":"warning","msg":"Это WARNING сообщение.","time":"2025-08-23 11:23:26.538"}
+{"level":"error","msg":"Это ERROR сообщение.","time":"2025-08-23 11:23:26.538"}
